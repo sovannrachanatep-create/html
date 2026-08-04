@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bayon&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <style>
+        .rectangle {
+            width: 180px;
+            height: 100px;
+            background-color: #00aeff;
+            border-radius: 0px 20px;
+            position: relative;
+            
+             font-family: "Bayon", sans-serif;
+             font-weight: 400;
+              font-style: normal;
+              
+            }
+
+        .rectangle2 {
+            width: 180px;
+            height: 100px;
+            background-color: #00aeff;
+            border-radius: 20px;
+            margin-top: 20px;
+            position: relative;
+              }
+
+        .rectangle2::after {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            bottom: -9px;
+            left: 50px;
+            transform: rotate(45deg);
+            background-color: #00aeff;
+            
+        }
+    </style>
+</head>
+
+    
+<body>
+    <div class="rectangle">
+    </div>
+    <div class="rectangle2">
+    </div>
+    
+</body>
+</html>
